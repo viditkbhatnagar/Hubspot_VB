@@ -1,0 +1,9 @@
+email,firstname,lastname,phone,company,jobtitle,city,state,country
+john.doe@example.com,john,DOE,5551234567,acme corp,developer,new york,ny,usa
+jane.smith@example.com,JANE,smith,(555) 987-6543,tech solutions,manager,los angeles,ca,usa
+bob@test.com,,,+1-555-111-2222,,,chicago,il,
+alice.johnson@company.org,alice,JOHNSON,555.333.4444,global industries,analyst,houston,TX,USA
+mike@email.com,  mike  ,  wilson  ,1-555-555-5555,innovation labs,consultant,phoenix,az,usa
+sarah.brown@work.net,sarah,brown,,digital services,director,san francisco,CA,
+test@invalid,Test,User,invalid-phone,Test Co,Tester,Seattle,WA,USA
+emily.davis@corp.com,emily,davis,+15557778888,future tech,specialist,boston,ma,usa
